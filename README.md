@@ -1,7 +1,7 @@
 # Exports-of-China-West-Africa
 Revamped Version of an Online Module Project (DS / ML Final Project)
 
-This repo is a data-driven project centered on Exploratory Data Analysis (EDA) and analytics, exploring a trilateral trade relationship between China, Nigeria and Ghana
+This repo is a data-driven project centered on Exploratory Data Analysis (EDA) and analytics, exploring a asymmetrical trade relationship between China, Nigeria and Ghana
 
 ## KEY RESEARCH QUESTION:
 
