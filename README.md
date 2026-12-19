@@ -7,7 +7,7 @@ This repo is a data-driven project centered on Exploratory Data Analysis (EDA) a
 
 "NEIGHBOURS AND REVITALISATION - HOW DOES WEST AFRICAN EXPORT RESILIENCE HOLD WITH CHINESE BANKING BENCHMARKS IN RETURN?"
 
-This project seeks to analyze the interplay between Chinese economic policies, specifically the LPR, and the resilience of West African exports. Using robust datasets and statistical methodologies, it aims to provide insightful visualizations and analytics illustrating this economic relationship.
+This project seeks to analyse the interplay between Chinese economic policies, specifically the LPR, and the resilience of West African exports. Using robust datasets and statistical methodologies, it aims to provide insightful visualisations and analytics illustrating this economic relationship.
 
 
 ## DATASET
@@ -23,11 +23,11 @@ The analysis is powered by a combined dataset curated from reputable sources, in
 
 ## TECH STACK
 
-A rich combination of tools and technologies was utilized to achieve the project’s goals:
+A rich combination of tools and technologies was utilised to achieve the project’s goals:
 
 • Python: Data cleaning, statistical analysis, and machine learning modeling.
 
-• PostgreSQL: Database management for large-scale datasets.
+• SQLite: Database management for smaller-scale datasets (light)
 
 • Plotly: State-of-the-art visualizations for both static and interactive graphics.
 
@@ -47,11 +47,13 @@ A rich combination of tools and technologies was utilized to achieve the project
 
 ## Extended Ventures
 
-This project serves as a precursor to an extended, mathematically intensive analysis of the Digital Silk Road (DSR) Initiative — a Chinese economic policy impacting global trade. The extended analysis:
+This project serves as a precursor to an extended, mathematically intensive analysis of the trade exposure of the same relationship:
 
-• Enhances focus on the trilateral trade dynamics in the context of energy
+• Enhances focus on the trade dynamics in the context of energy and strategic geopolitics
 
-• Bridges outcomes into a unified website using a JSON data bridge for efficient visualization dissemination.
+• Bridges the outcomes of this project into a unified website using a JSON data bridge for efficient visualisation dissemination.
+
+- Expands on machine learning models to predict long-term impacts under various economic scenarios and utilising game theory to support and strategically forecast future outcomes 
 
 When combined, these projects form a cohesive exploration of the initiatives shaping global trade, specifically for China, West Africa, and third-party stakeholders.
 
@@ -60,4 +62,5 @@ Future Directions
 
 • Website Deployment: Culminating this research into a user-facing website to enable broader access to findings
 
-• Mathematical Deep Dive: Expanding on machine learning models to predict long-term impacts under various economic scenarios and urilising game theory to support
+- Tutorial: Once website is up and viewership is positively consistent, I’ll release a tutorial to help develop this kind of program 
+
